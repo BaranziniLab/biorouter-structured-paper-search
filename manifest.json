@@ -1,0 +1,40 @@
+{
+  "name": "structuredpapersearchagent",
+  "display_name": "StructuredPaperSearchAgent",
+  "description": "MCP adapter for structured paper and full-text metadata search across scholarly APIs, section-aware evidence extraction, and provenance-first literature queries.",
+  "version": "0.1.0",
+  "entry_point": "structuredpapersearchagent",
+  "repository": "https://github.com/BaranziniLab/StructuredPaperSearchAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "SEMANTIC_SCHOLAR_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "Optional Semantic Scholar API key",
+      "secret": true
+    },
+    {
+      "key": "PAPER_SEARCH_CONTACT_EMAIL",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Contact email for scholarly APIs that request polite identification",
+      "secret": false
+    },
+    {
+      "key": "STRUCTURED_PAPER_SEARCH_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "default": "INFO",
+      "description": "Logging level",
+      "secret": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "structured-paper-search",
+      "description": "Use StructuredPaperSearchAgent for structured scholarly paper and evidence search workflows with guarded API access."
+    }
+  ]
+}
