@@ -1,3 +1,3 @@
-"""StructuredPaperSearchAgent."""
+"""StructuredPaperSearchAgent, a Biorouter extension built on the BRXT adapter kit."""
 
-__all__ = ["server"]
+__version__ = "0.2.0"

@@ -1,0 +1,92 @@
+{
+  "kit_spec": 1,
+  "service": "papersearch",
+  "service_title": "scholarly paper search",
+  "kind": "sunset",
+  "notice": {
+    "status": "superseded_by",
+    "replacement": "LiteratureAgent",
+    "replacement_id": "literatureagent",
+    "reason": "Its searches (OpenAlex, Crossref, PubMed, Semantic Scholar, bioRxiv) are now part of LiteratureAgent, which also adds Unpaywall.",
+    "use_instead": "Install LiteratureAgent from BAAM and use literature_get in place of this extension's call tool."
+  },
+  "log_level_env": "STRUCTURED_PAPER_SEARCH_LOG_LEVEL",
+  "targets": [
+    {
+      "name": "openalex",
+      "base_url": "https://api.openalex.org",
+      "env_query": [
+        {
+          "param": "mailto",
+          "env": "PAPER_SEARCH_CONTACT_EMAIL"
+        }
+      ],
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/works"
+      ]
+    },
+    {
+      "name": "crossref",
+      "base_url": "https://api.crossref.org",
+      "env_query": [
+        {
+          "param": "mailto",
+          "env": "PAPER_SEARCH_CONTACT_EMAIL"
+        }
+      ],
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/works"
+      ]
+    },
+    {
+      "name": "pubmed",
+      "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+      "env_query": [
+        {
+          "param": "email",
+          "env": "PAPER_SEARCH_CONTACT_EMAIL"
+        }
+      ],
+      "get_routes": [
+        "/*.fcgi"
+      ],
+      "examples": [
+        "/esearch.fcgi"
+      ]
+    },
+    {
+      "name": "semantic_scholar",
+      "base_url": "https://api.semanticscholar.org/graph/v1",
+      "credential": {
+        "env": "SEMANTIC_SCHOLAR_API_KEY",
+        "scheme": "header",
+        "header_name": "x-api-key",
+        "required": false
+      },
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/paper/search"
+      ]
+    },
+    {
+      "name": "biorxiv",
+      "base_url": "https://api.biorxiv.org",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/details/biorxiv/2024-01-01/2024-01-02/0"
+      ]
+    }
+  ],
+  "id": "structuredpapersearchagent",
+  "display_name": "StructuredPaperSearchAgent"
+}

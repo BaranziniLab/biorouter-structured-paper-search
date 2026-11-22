@@ -1,26 +1,10 @@
 ---
 name: structured-paper-search
-description: Use StructuredPaperSearchAgent for structured scholarly paper and evidence search workflows, source provenance, and guarded API/tool access.
-license: Apache-2.0
-user-invocable: true
+description: "Moved: use literatureagent instead. This skill no longer holds instructions."
 ---
 
-# StructuredPaperSearchAgent
+# structured-paper-search has moved
 
-Use this skill when work needs structured scholarly paper and evidence search rather than prompt-only reasoning.
+This skill was bundled with StructuredPaperSearchAgent. Its content now lives in `literatureagent`. Install `literatureagent` from BAAM in Biorouter and use it instead.
 
-## Workflow
-
-1. Call `get_structuredpapersearchagent_status` to confirm configured environment variables, targets, and Apache-2.0 license metadata.
-2. Call `list_structuredpapersearchagent_api_targets` before using any API target name.
-3. Prefer read-only `GET`, `HEAD`, or `OPTIONS` API calls. For mutation-capable methods, require explicit user approval and pass `allow_mutation=true`.
-4. Preserve returned identifiers, URLs, timestamps, accessions, DOIs, job IDs, or status fields in the final answer.
-5. Use `summarize_structuredpapersearchagent_resource` for exported JSON payloads before drawing conclusions.
-6. Do not run local commands unless the user approves the exact command and `allow_execute=true` is supplied.
-
-## Guardrails
-
-- Treat credentials as secrets; never print API keys or tokens.
-- Distinguish API-reported facts from inference.
-- Keep wet-lab, clinical, regulatory, and compute-impacting actions as plans until the user explicitly approves them.
-- When an API result is incomplete or unauthenticated, say so clearly.
+StructuredPaperSearchAgent is now part of LiteratureAgent (BAAM id literatureagent). This extension gets no further updates. Why: Its searches (OpenAlex, Crossref, PubMed, Semantic Scholar, bioRxiv) are now part of LiteratureAgent, which also adds Unpaywall. Use instead: Install LiteratureAgent from BAAM and use literature_get in place of this extension's call tool.

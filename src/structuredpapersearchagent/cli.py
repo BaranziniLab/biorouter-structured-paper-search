@@ -1,9 +1,5 @@
-"""Command-line entry point for StructuredPaperSearchAgent."""
+"""Command line entry point for StructuredPaperSearchAgent (the manifest's entry_point)."""
 
-from __future__ import annotations
+from structuredpapersearchagent.server import main
 
-from .server import main as server_main
-
-
-def main() -> None:
-    server_main()
+__all__ = ["main"]
