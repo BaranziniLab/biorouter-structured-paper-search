@@ -1,10 +1,12 @@
-# StructuredPaperSearchAgent
+# Structured Paper Search
 
-Final release. Scholarly paper search, now part of LiteratureAgent, which replaces this extension. It keeps working until you switch, and gets no further updates.
+A Biorouter extension for scholarly paper search.
+
+Final release. Scholarly paper search, now part of Literature, which replaces this extension. It keeps working until you switch, and gets no further updates.
 
 Current version: **0.2.0**
 
-> **Sunset.** StructuredPaperSearchAgent is now part of LiteratureAgent (BAAM id literatureagent). This extension gets no further updates. Why: Its searches (OpenAlex, Crossref, PubMed, Semantic Scholar, bioRxiv) are now part of LiteratureAgent, which also adds Unpaywall. Use instead: Install LiteratureAgent from BAAM and use literature_get in place of this extension's call tool.
+> **Sunset.** Structured Paper Search is now part of Literature (BAAM id literatureagent). This extension gets no further updates. Why: Its searches (OpenAlex, Crossref, PubMed, Semantic Scholar, bioRxiv) are now part of Literature, which also adds Unpaywall. Use instead: Install Literature from BAAM and use literature_get in place of this extension's call tool.
 
 This is a Biorouter extension (a `.brxt` bundle) built on the BRXT adapter kit
 1.0.0. Install it from BAAM in Biorouter, or from a file:
