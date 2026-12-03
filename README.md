@@ -64,6 +64,34 @@ workflow refuses any other tag. Do not edit `src/structuredpapersearchagent/_kit
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
 
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+Version 0.2.0 was the final release under the historical ID `structuredpapersearchagent`. Its successor has the approved catalog ID [`literature`](https://github.com/BaranziniLab/biorouter-literature).
+
+The extension and the Biorouter BRXT adapter kit 1.0.0 used for this release are licensed under Apache-2.0.
+
+### Data and services
+
+The catalog credits the following services for version 0.1.0.
+
+- **bioRxiv and medRxiv API** was provided by Cold Spring Harbor Laboratory. The archived policy record found no API-wide terms on the service page. Each preprint’s metadata identifies its own license.
+- **Crossref REST API** was provided by Crossref. The catalog records broad reuse rights for almost all metadata. Publishers or authors may hold copyright in abstracts. Crossref requests a contact email for its polite pool. [Crossref API documentation](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
+- **OpenAlex API** was provided by OurResearch. OpenAlex releases its records under the CC0 public-domain dedication. The catalog separately records service pricing and request limits as of November 28, 2026. [OpenAlex pricing](https://help.openalex.org/access/pricing.md) · [OpenAlex authentication](https://help.openalex.org/api/authentication.md)
+- **Semantic Scholar Graph API v1** was provided by Allen Institute for AI. The recorded agreement grants limited, non-exclusive, terminable access. Individual datasets and third-party content retain their own licenses. The agreement restricts redistribution or sublicensing of the API and sets rate limits. It calls for attribution to Semantic Scholar and for research publications to cite The Semantic Scholar Open Data Platform. [Semantic Scholar API license](https://www.semanticscholar.org/product/api/license)
+- **NCBI E-utilities** was provided by the National Center for Biotechnology Information, US National Library of Medicine. NLM claims no copyright in PubMed abstracts. Publishers or authors may hold those rights. NCBI places no restrictions on the molecular data it holds, and submitters may claim rights in their data. NCBI’s policy asks scripts to identify the tool and contact email, respect rate and scheduling limits, and show its disclaimer and copyright notice to users. [NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/)
+
+### Contributors
+
+- Wanjun Gu, Baranzini Lab, UCSF: author
+
+This extension's copyright line and licence are in `LICENSE` and `NOTICE`.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
